@@ -42,6 +42,8 @@ Installing `pymuon-suite` also means that its core library gets added to your Py
 
 `pymuon-suite` is written as part of the Muon Spectroscopy Computational Project, a collaboration between the [Scientific Computing Department](https://stfc.ukri.org/about-us/where-we-work/daresbury-laboratory/scientific-computing-department/) and the [ISIS Muon Group](https://www.isis.stfc.ac.uk/Pages/Muons.aspx) within the [Science and Technology Facilities Council](https://www.ukri.org/councils/stfc/). It uses heavily the [Atomic Simulation Environment](https://wiki.fysik.dtu.dk/ase/) and [Soprano](https://github.com/CCP-NC/soprano) libraries. It also contains data extracted from [DFTB.org](https://dftb.org/) to help running Density Functional Tight Binding calculations.
 
+## How to cite `pymuon-suite`
+
 If you use `pymuon-suite` for your research, you should cite all the relevant external software or their papers, and in addition, you should cite:
 
 * [S. Sturniolo, L. Liborio, S. Jackson, *Comparison between density functional theory and density functional tight binding approaches for finding the muon stopping site in organic molecular crystals*](https://aip.scitation.org/doi/full/10.1063/1.5085197) for `pm-muairss` and `pm-muairss-gen`
