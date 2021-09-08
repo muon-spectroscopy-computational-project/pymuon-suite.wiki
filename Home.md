@@ -28,8 +28,8 @@ Once that's done, you will have access to all the `pymuon-suite` tools from the 
 
 Once the suite is installed, the following tools are available:
 
-* [[`pm-muairss`|PM Muairss]]: allows to use [Ab-Initio Random Structure Searching](https://iopscience.iop.org/article/10.1088/0953-8984/23/5/053201/meta) to find muon stopping sites. This tool will both generate random structures that can be optimised with use of DFT or other quantum chemistry software and analyse the results of these calculations to identify the most likely stopping sites;
-* `pm-muairss-gen`: a legacy alias for `pm-muairss` that will only take care of the generation step, but not the analysis;
+* [`pm-muairss`](MuAIRSS): allows to use [Ab-Initio Random Structure Searching](https://iopscience.iop.org/article/10.1088/0953-8984/23/5/053201/meta) to find muon stopping sites. This tool will both generate random structures that can be optimised with use of DFT or other quantum chemistry software and analyse the results of these calculations to identify the most likely stopping sites;
+* [`pm-muairss-gen`](MuAIRSS): a legacy alias for `pm-muairss` that will only take care of the generation step, but not the analysis;
 * `pm-uep-opt`: uses an electronic density output from a DFT calculation to compute an Unperturbed Electrostatic Potential, and given a certain muon starting position, relaxes it to the closest local minimum;
 * `pm-uep-plot`: uses an electronic density output from a DFT calculation to compute an Unperturbed Electrostatic Potential, and creates line or plane slice plots of it;
 * `pm-symmetry`: analyses the symmetry of a structure with [`spglib`](http://spglib.github.io/spglib/) and identifies the Wyckoff points, which ones are occupied, and which ones can be ruled out as saddle points of the potential purely by geometric considerations, thus very quickly providing some candidates for muon stopping sites in crystals;
