@@ -14,7 +14,25 @@ To this end, `pymuon-suite` has a number of scripts that will help you automate 
 
 ## Getting started
 
-In order to get started using `pymuon-suite`, you will need a functional installation of Python 3.6+, the tool `pip` to access the Python Package Index, and a working connection to the internet. The process tends to be more straightforward for Linux and Mac users, but it can easily be done in Windows too in various ways, for example by installing the [Anaconda](https://www.anaconda.com/products/individual) Python distribution, which can be launched with a few clicks. Once in a running Python environment, the necessary steps are simply:
+In order to get started using `pymuon-suite`, you will need a functional installation of Python 3.7+, a working connection to the internet, and either of the tools `pip` or `conda` to access Python package repositories. Installing Python and pip/conda tends to be more straightforward for Linux and Mac users, but it can easily be done in Windows too in various ways, for example by installing the [Anaconda](https://www.anaconda.com/products/individual) Python distribution, which can be launched with a few clicks. Once in a running Python environment, run the following command:
+
+If using pip: 
+```
+pip install pymuonsuite
+```
+
+If using conda (skip the first two lines if you have set up the `conda-forge` channel before): 
+```
+conda config --add channels conda-forge
+conda config --set channel_priority strict
+conda install pymuonsuite
+```
+
+Once that's done, you will have access to all the `pymuon-suite` tools from the command line.
+
+## Installation from Source (not recommended)
+
+If you can't or don't want to use the pip or conda install methods above, you can install `pymuon-suite` from source instead. Given a running Python environment:
 
 1. download the `pymuon-suite` source code, either as a [ZIP file](https://github.com/muon-spectroscopy-computational-project/pymuon-suite/archive/refs/heads/master.zip), choosing one of our [Releases](https://github.com/muon-spectroscopy-computational-project/pymuon-suite/releases) if there are any, or directly cloning the repository;
 
@@ -22,7 +40,7 @@ In order to get started using `pymuon-suite`, you will need a functional install
 
 3. run the install command `pip install ./` within that folder to install the suite as well as all its missing dependencies.
 
-Once that's done, you will have access to all the `pymuon-suite` tools from the command line. We have plans to upload `pymuon-suite` to the Python Package Index so it can be installed directly from there as well, but that is currently not yet implemented.
+Once that's done, you will have access to all the `pymuon-suite` tools from the command line.
 
 ## List of tools
 
